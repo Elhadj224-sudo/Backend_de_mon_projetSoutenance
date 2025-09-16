@@ -1,0 +1,2513 @@
+{"level":"info","message":"🔐 Premier admin créé automatiquement"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68a6f847ba9788587b4c7162, Titre=\"Reboisement des aux et fôrets\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68a6fa0dba9788587b4c7166, Titre=\"Reboisement des aux et fôrets dans la republique de guinée\""}
+{"level":"info","message":"✅ Nouveau membre ajouté : Fatou Diallo (ca)"}
+{"level":"info","message":"🔐 Premier admin créé automatiquement"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68a6f847ba9788587b4c7162, Titre=\"Reboisement des aux et fôrets dans la republique de guinée notament conakry\""}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68a6fa0dba9788587b4c7166, Titre=\"Reboisement des aux et fôrets dans la republique de guinée\""}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68a71c199e58a49b73232b4b, Titre=\"Formation en LeaderShip\""}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68a71c199e58a49b73232b4b, Titre=\"Formation en LeaderShip et le développement personnel\""}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68a71c199e58a49b73232b4b, Titre=\"Formation en LeaderShip et le développement personnel\""}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68a71c7e9e58a49b73232b52, Titre=\"Formation en LeaderShip et le développement personnel\""}
+{"level":"info","message":"✅ Nouveau membre ajouté : Saliou Diallo (undefined)"}
+{"level":"info","message":"🗑️ Membre supprimé : Fatou Diallo (undefined)"}
+{"error":"member is not defined","level":"error","message":"❌ Échec d'ajout/modification membre"}
+{"level":"info","message":"✅ Nouveau membre ajouté : Saliou Diallo (ID=68a71f8f9fc829c2bfe039e7)"}
+{"level":"info","message":"🗑️ Membre supprimé : ID=68a71f8f9fc829c2bfe039e7, Nom=Saliou Diallo, Organisation=undefined"}
+{"level":"info","message":"✅ Nouveau membre ajouté : Saliou Diallo (ID=68a71fffbe2b75ed035554db)"}
+{"level":"info","message":"🗑️ Membre supprimé : ID=68a71fffbe2b75ed035554db, Nom=Saliou Diallo"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68a720bebe2b75ed035554e0, Titre=\"Campagne de vaccination\""}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68a720bebe2b75ed035554e0, Titre=\"Campagne de vaccination contre le paludisme\""}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68a720bebe2b75ed035554e0, Titre=\"Campagne de vaccination contre le paludisme\""}
+{"level":"info","message":"✅ Nouveau membre ajouté : Abdoulaye deux sylla (ID=68a721f97c0bf60ae96b95a7)"}
+{"level":"info","message":"🗑️ Membre supprimé : ID=68a721f97c0bf60ae96b95a7, Nom=Abdoulaye deux sylla"}
+{"error":"Member validation failed: name: Path `name` is required., role: Path `role` is required., bio: Path `bio` is required., img: Path `img` is required.","level":"error","message":"❌ Échec d'ajout/modification membre"}
+{"error":"Member validation failed: name: Path `name` is required., role: Path `role` is required., bio: Path `bio` is required., img: Path `img` is required.","level":"error","message":"❌ Échec d'ajout/modification membre"}
+{"error":"Member validation failed: name: Path `name` is required., role: Path `role` is required., bio: Path `bio` is required., img: Path `img` is required.","level":"error","message":"❌ Échec d'ajout/modification membre"}
+{"error":"Member validation failed: name: Path `name` is required., role: Path `role` is required., bio: Path `bio` is required.","level":"error","message":"❌ Échec d'ajout/modification membre"}
+{"error":"Member validation failed: name: Path `name` is required., role: Path `role` is required., bio: Path `bio` is required., img: Path `img` is required.","level":"error","message":"❌ Échec d'ajout/modification membre"}
+{"error":"Member validation failed: name: Path `name` is required., role: Path `role` is required., bio: Path `bio` is required., img: Path `img` is required.","level":"error","message":"❌ Échec d'ajout/modification membre"}
+{"level":"warn","message":"⚠️ Validation échouée : Tous les champs obligatoires doivent être remplis"}
+{"level":"warn","message":"⚠️ Validation échouée : Tous les champs obligatoires doivent être remplis"}
+{"level":"warn","message":"⚠️ Validation échouée : Tous les champs obligatoires doivent être remplis"}
+{"level":"warn","message":"⚠️ Validation échouée : Tous les champs obligatoires doivent être remplis"}
+{"level":"warn","message":"⚠️ Validation échouée : Tous les champs obligatoires doivent être remplis"}
+{"level":"warn","message":"⚠️ Validation échouée : Tous les champs obligatoires doivent être remplis"}
+{"level":"warn","message":"⚠️ Validation échouée : Tous les champs obligatoires doivent être remplis"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"✅ Nouveau membre ajouté : \"Saliou Diallo\" (ID=68a73a77c95867446edbb1dd)"}
+{"level":"info","message":"✅ Nouveau membre ajouté : \"Ousmane  Diallo\" (ID=68a73b34c95867446edbb1e1)"}
+{"level":"info","message":"🗑️ Membre supprimé : ID=68a71d2287ffee23d60eaf74, Nom=Saliou Diallo"}
+{"level":"info","message":"🗑️ Membre supprimé : ID=68a73b34c95867446edbb1e1, Nom=\"Ousmane  Diallo\""}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le titre doit faire au moins 5 caractères, Le contenu doit faire au moins 10 caractères"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68a73d509e533dfbb2d27dd6, Titre=\"Campagne de vaccination\""}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68a73d509e533dfbb2d27dd6, Titre=\"Campagne de vaccination contre le rhumatisme\""}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68a73d509e533dfbb2d27dd6, Titre=\"Campagne de vaccination contre le rhumatisme\""}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login admin"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login admin"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login admin"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68a71c7e9e58a49b73232b52, Titre=\"Formation en LeaderShip et le développement personnel\""}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68ad973d8cd82847d2723da7, Titre=\"Formation en développement personnel\""}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68ad973d8cd82847d2723da7, Titre=\"Formation en développement personnel pur la croissance personnel\""}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le titre doit faire au moins 5 caractères, Le contenu doit faire au moins 10 caractères"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le titre doit faire au moins 5 caractères, Le contenu doit faire au moins 10 caractères"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le titre doit faire au moins 5 caractères, Le contenu doit faire au moins 10 caractères"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le titre doit faire au moins 5 caractères, Le contenu doit faire au moins 10 caractères"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68ada91edde53e8468f9fd79, Titre=\"Gestion du bureau APUDEP\""}
+{"level":"info","message":"🔔 Événement Socket.IO émis pour la nouvelle actualité ID=68adb24f3ddd6db4a6fc83f6"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68adb24f3ddd6db4a6fc83f6, Titre=\"Gestion du bureau APUDEP Dans le respect des postes\""}
+{"level":"info","message":"🔔 Événement Socket.IO émis pour la nouvelle actualité ID=68adb5a464b9f0e91264a068"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68adb5a464b9f0e91264a068, Titre=\"Gestion du bureau APUDEP Dans le respect des postes\""}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68adb5f2505178ed30f0c6e6)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68adb5f2505178ed30f0c6e6, Titre=\"Gestion du bureau APUDEP Dans le respect des postes\""}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68adb700505178ed30f0c6e9)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68adb700505178ed30f0c6e9, Titre=\"Gestion du bureau APUDEP Dans le respect des postes\""}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68adb700505178ed30f0c6e9, Titre=\"Gestion du bureau APUDEP Dans le respect des postes\""}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68adb772505178ed30f0c6ee)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68adb772505178ed30f0c6ee, Titre=\"Gestion du bureau APUDEP Dans le respect des postes\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68adb772505178ed30f0c6ee, Titre=\"Gestion du bureau APUDEP Dans le respect des postes\""}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68adb5f2505178ed30f0c6e6, Titre=\"Gestion du bureau APUDEP Dans le respect des postes\""}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68adb5a464b9f0e91264a068, Titre=\"Gestion du bureau APUDEP Dans le respect des postes\""}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68adb24f3ddd6db4a6fc83f6, Titre=\"Gestion du bureau APUDEP Dans le respect des postes\""}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68ada91edde53e8468f9fd79, Titre=\"Gestion du bureau APUDEP\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68a6f847ba9788587b4c7162, Titre=\"Reboisement des aux et fôrets dans la republique de guinée notament conakry\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la mise à jour : Le titre doit faire au moins 5 caractères, Le contenu doit faire au moins 10 caractères"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la mise à jour : Le titre doit faire au moins 5 caractères, Le contenu doit faire au moins 10 caractères"}
+{"level":"warn","message":"⚠️ Tentative de modification d'une actualité inexistante (ID: 68a6f847ba9788587b4c7162)"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756220151318-whatsapp1.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68ad973d8cd82847d2723da7, Titre=\"\"Formation en développement personnel pur la croissance personnel\"\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756220223345-WhatsApp2.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68ad973d8cd82847d2723da7, Titre=\"\"Formation en développement personnel pur la croissance personnel\"\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756220468129-WhatsApp2.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68ad973d8cd82847d2723da7, Titre=\"\"Formation en développement personnel pur la croissance personnel\"\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756220896388-WhatsApp2.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68ad973d8cd82847d2723da7, Titre=\"\"Formation en développement personnel pur la croissance personnel\"\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756221226434-WhatsApp2.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68ad973d8cd82847d2723da7, Titre=\"\"Formation en développement personnel pur la croissance personnel\"\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756221594942-PHOTO.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68ad973d8cd82847d2723da7, Titre=\"\"Formation en développement personnel pur la croissance personnel\"\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68aeda875d0a7cc60bec8db8)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68aeda875d0a7cc60bec8db8, Titre=\"\"Formation en leadership transformationnel\"\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"error":"path is not defined","level":"error","message":"❌ Erreur serveur lors de la mise à jour d'actualité"}
+{"error":"path is not defined","level":"error","message":"❌ Erreur serveur lors de la mise à jour d'actualité"}
+{"error":"fs is not defined","level":"error","message":"❌ Erreur serveur lors de la mise à jour d'actualité"}
+{"level":"info","message":"🗑️ Ancienne image supprimée : C:\\Users\\GLS\\Desktop\\Backend_de_mon_projetSoutenance\\apudep-backend\\uploads\\1756289671663-PHOTO.jpg"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756289962898-PHOTO.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68aeda875d0a7cc60bec8db8, Titre=\"\"Formation en leadership transformationnel\"\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756290012282-PHOTO.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68aeda875d0a7cc60bec8db8, Titre=\"\"Formation en leadership transformationnel\"\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756290043793-PHOTO.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68aeda875d0a7cc60bec8db8, Titre=\"\"Formation en leadership transformationnel\"\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68aedc28e49d4bbcf0f6ccd7)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68aedc28e49d4bbcf0f6ccd7, Titre=\"\"Formation en leadership transformationnel\"\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68aeda875d0a7cc60bec8db8, Titre=\"\"Formation en leadership transformationnel\"\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68aedd26e49d4bbcf0f6ccde)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68aedd26e49d4bbcf0f6ccde, Titre=\"\"Mise en place des membres du bureau apudep\"\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"error":"getaddrinfo ENOTFOUND ac-xhx14zf-shard-00-02.qc8vy5i.mongodb.net","level":"error","message":"❌ Échec de récupération des actualités"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"error":"Illegal arguments: undefined, string","level":"error","message":"❌ Erreur lors du login admin"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68ad973d8cd82847d2723da7, Titre=\"\"Formation en développement personnel pur la croissance personnel\"\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"info","message":"🔐 Premier admin créé automatiquement"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🔐 Premier admin créé automatiquement"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"error":"Operation `news.find()` buffering timed out after 10000ms","level":"error","message":"❌ Échec de récupération des actualités"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Ancienne image supprimée : C:\\Users\\GLS\\Desktop\\Backend_de_mon_projetSoutenance\\apudep-backend\\uploads\\1756290088800-PHOTO.jpg"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756463324307-PHOTO.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68aedc28e49d4bbcf0f6ccd7, Titre=\"Formation en leadership transformationnel\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756463369233-PHOTO.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68aedc28e49d4bbcf0f6ccd7, Titre=\"Formation en leadership transformationnel\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756463405604-CHEVEUX.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68aedc28e49d4bbcf0f6ccd7, Titre=\"Formation en leadership transformationnel\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756463536363-PHOTO.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68aedc28e49d4bbcf0f6ccd7, Titre=\"Formation en leadership transformationnel\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756464101065-PHOTO.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68aedc28e49d4bbcf0f6ccd7, Titre=\"Formation en leadership transformationnel\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Ancienne image supprimée : C:\\Users\\GLS\\Desktop\\Backend_de_mon_projetSoutenance\\apudep-backend\\uploads\\1756464101065-PHOTO.jpg"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756464182858-MED.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68aedc28e49d4bbcf0f6ccd7, Titre=\"Formation en leadership transformationnel\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Ancienne image supprimée : C:\\Users\\GLS\\Desktop\\Backend_de_mon_projetSoutenance\\apudep-backend\\uploads\\1756290342573-LONGRICH.jpg"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756464394117-PHOTO.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68aedd26e49d4bbcf0f6ccde, Titre=\"Mise en place des membres du bureau apudep\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Ancienne image supprimée : C:\\Users\\GLS\\Desktop\\Backend_de_mon_projetSoutenance\\apudep-backend\\uploads\\1756464394117-PHOTO.jpg"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756464468807-LONGRICH.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68aedd26e49d4bbcf0f6ccde, Titre=\"Mise en place des membres du bureau apudep\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"level":"info","message":"🟢 Admin connecté avec succès"}
+{"error":"User validation failed: username: Path `username` is required.","level":"error","message":"❌ Erreur lors du login admin"}
+{"error":"User validation failed: username: Path `username` is required.","level":"error","message":"❌ Erreur lors du login admin"}
+{"error":"E11000 duplicate key error collection: apudep-backend.users index: username_1 dup key: { username: \"admin\" }","level":"error","message":"❌ Erreur lors du login admin"}
+{"error":"E11000 duplicate key error collection: apudep-backend.users index: username_1 dup key: { username: \"admin\" }","level":"error","message":"❌ Erreur lors du login admin"}
+{"level":"info","message":"🔐 Premier admin créé automatiquement"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion admin : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"info","message":"🟢 Premier admin créé automatiquement"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"info","message":"🚀 Serveur en cours sur le port 3000"}
+{"level":"info","message":"🟢 L'utilisateur admin existe déjà"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68aedc28e49d4bbcf0f6ccd7, Titre=\"Formation en leadership transformationnel\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"warn","message":"🔴 Échec de connexion : mot de passe incorrect"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68b5715967cc822f79bc2eed)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68b5715967cc822f79bc2eed, Titre=\"Mise en place du bureau apudep\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Nouveau membre ajouté : Boubacar Conde\n (ID=68b58a357684be92cc630b79)"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'utilisateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Membre supprimé : ID=68a71f00cc8741c56c000ba7, Nom=Saliou Diallo"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Ancienne image supprimée : C:\\Users\\GLS\\Desktop\\Backend_de_mon_projetSoutenance\\apudep-backend\\uploads\\1756721497955-PHOTO.jpg"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756983289450-Bureau APUDEP .png"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68b5715967cc822f79bc2eed, Titre=\"Mise en place du bureau de l'APUDEP\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Ancienne image supprimée : C:\\Users\\GLS\\Desktop\\Backend_de_mon_projetSoutenance\\apudep-backend\\uploads\\1756464468807-LONGRICH.jpg"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1756983409866-APUDEP UNION.jpg"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68aedd26e49d4bbcf0f6ccde, Titre=\"Mise en place des membres du bureau de l'APUDEP\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"error":"Operation `news.find()` buffering timed out after 10000ms","level":"error","message":"❌ Échec de récupération des actualités"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"error":"connection <monitor> to 65.62.17.239:27017 closed","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"connect ETIMEDOUT 65.62.17.239:27017","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"connect ETIMEDOUT 65.62.17.239:27017","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"connect ETIMEDOUT 65.62.17.239:27017","level":"error","message":"❌ Erreur lors du login"}
+{"error":"Socket 'secureConnect' timed out after 49689ms (connectTimeoutMS: 30000)","level":"error","message":"❌ Erreur lors du login"}
+{"error":"getaddrinfo ENOTFOUND ac-xhx14zf-shard-00-01.qc8vy5i.mongodb.net","level":"error","message":"❌ Erreur lors du login"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le contenu doit faire au moins 10 caractères"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le contenu doit faire au moins 10 caractères"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le contenu doit faire au moins 10 caractères"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le contenu doit faire au moins 10 caractères"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le contenu doit faire au moins 10 caractères"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le contenu doit faire au moins 10 caractères"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le contenu doit faire au moins 10 caractères"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le contenu doit faire au moins 10 caractères"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le titre doit faire au moins 5 caractères, Le contenu doit faire au moins 10 caractères"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le titre doit faire au moins 5 caractères, Le contenu doit faire au moins 10 caractères"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le titre doit faire au moins 5 caractères, Le contenu doit faire au moins 5 caractères"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le titre doit faire au moins 5 caractères, Le contenu doit faire au moins 5 caractères"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le titre doit faire au moins 5 caractères"}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68c0406618425dee45de7675)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68c0406618425dee45de7675, Titre=\"Sensibilisation des jeunes sur la pollution de l'environnement dans toutes les zones de Guinée\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"error":"getaddrinfo ENOTFOUND ac-xhx14zf-shard-00-01.qc8vy5i.mongodb.net","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"Operation `news.find()` buffering timed out after 10000ms","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"Operation `news.find()` buffering timed out after 10000ms","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68c0406618425dee45de7675, Titre=\"Sensibilisation des jeunes sur la pollution de l'environnement dans toutes les zones de Guinée\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68c0406618425dee45de7675, Titre=\"Sensibilisation des jeunes sur la pollution de l'environnement dans toutes les zones de Guinée\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Ancienne image supprimée : C:\\Users\\GLS\\Desktop\\Backend_de_mon_projetSoutenance\\apudep-backend\\uploads\\1757429862284-pita.png"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1757431317261-pita.png"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68c0406618425dee45de7675, Titre=\"Sensibilisation des jeunes sur la pollution de l'environnement dans toutes les zones de Guinée\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Ancienne image supprimée : C:\\Users\\GLS\\Desktop\\Backend_de_mon_projetSoutenance\\apudep-backend\\uploads\\1757431317261-pita.png"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1757431376669-pita.png"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68c0406618425dee45de7675, Titre=\"Sensibilisation des jeunes sur la pollution de l'environnement dans toutes les zones de Guinée\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Ancienne image supprimée : C:\\Users\\GLS\\Desktop\\Backend_de_mon_projetSoutenance\\apudep-backend\\uploads\\1757431376669-pita.png"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1757431480905-pita.png"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68c0406618425dee45de7675, Titre=\"Sensibilisation des jeunes sur la pollution de l'environnement dans toutes les zones de Guinée\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Ancienne image supprimée : C:\\Users\\GLS\\Desktop\\Backend_de_mon_projetSoutenance\\apudep-backend\\uploads\\1757431480905-pita.png"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1757431560136-pita.png"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68c0406618425dee45de7675, Titre=\"Sensibilisation des jeunes sur la pollution de l'environnement dans toutes les zones de Guinée\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Ancienne image supprimée : C:\\Users\\GLS\\Desktop\\Backend_de_mon_projetSoutenance\\apudep-backend\\uploads\\1757431560136-pita.png"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1757431828321-pita.png"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68c0406618425dee45de7675, Titre=\"Sensibilisation des jeunes sur la pollution de l'environnement dans toutes les zones de Guinée\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68c0406618425dee45de7675, Titre=\"Sensibilisation des jeunes sur la pollution de l'environnement dans toutes les zones de Guinée\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68c0406618425dee45de7675, Titre=\"Sensibilisation des jeunes sur la pollution de l'environnement dans toutes les zones de Guinée\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68c0406618425dee45de7675, Titre=\"Sensibilisation des jeunes sur la pollution de l'environnement dans toutes les zones de Guinée\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68aedd26e49d4bbcf0f6ccde, Titre=\"Mise en place des membres du bureau de l'APUDEP\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68aedd26e49d4bbcf0f6ccde, Titre=\"Mise en place des membres du bureau de l'APUDEP\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68c0406618425dee45de7675, Titre=\"Sensibilisation des jeunes sur la pollution de l'environnement dans toutes les zones de Guinée\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68b5715967cc822f79bc2eed, Titre=\"Mise en place du bureau de l'APUDEP\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"error":"getaddrinfo ENOTFOUND ac-xhx14zf-shard-00-01.qc8vy5i.mongodb.net","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"getaddrinfo ENOTFOUND ac-xhx14zf-shard-00-01.qc8vy5i.mongodb.net","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"getaddrinfo ENOTFOUND ac-xhx14zf-shard-00-01.qc8vy5i.mongodb.net","level":"error","message":"❌ Erreur lors du login"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"error":"Socket 'secureConnect' timed out after 30211ms (connectTimeoutMS: 30000)","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"Socket 'secureConnect' timed out after 30198ms (connectTimeoutMS: 30000)","level":"error","message":"❌ Échec de récupération des actualités"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68b5715967cc822f79bc2eed, Titre=\"Mise en place du bureau de l'APUDEP\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68c1fb00cf578b18e964dfbc)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68c1fb00cf578b18e964dfbc, Titre=\"uiosjjlksk\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68c1fb00cf578b18e964dfbc, Titre=\"uiosjjlksk\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68c1fb3bcf578b18e964dfc3)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68c1fb3bcf578b18e964dfc3, Titre=\"Formation\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68c1fb3bcf578b18e964dfc3, Titre=\"Formation\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68b5715967cc822f79bc2eed, Titre=\"Mise en place du bureau de l'APUDEP\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le titre doit faire au moins 5 caractères"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le titre doit faire au moins 5 caractères"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le titre doit faire au moins 5 caractères"}
+{"level":"warn","message":"⚠️ Validation échouée lors de la création : Le titre doit faire au moins 5 caractères"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Ancienne image supprimée : C:\\Users\\GLS\\Desktop\\Backend_de_mon_projetSoutenance\\apudep-backend\\uploads\\1756983289450-Bureau APUDEP .png"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1757547133639-Bureau APUDEP .png"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68b5715967cc822f79bc2eed, Titre=\"Mise en place du bureau de l'APUDEP\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68b5715967cc822f79bc2eed, Titre=\"Mise en place du bureau de l'APUDEP\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68b5715967cc822f79bc2eed, Titre=\"Mise en place du bureau de l'APUDEP\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68b5715967cc822f79bc2eed, Titre=\"Mise en place du bureau de l'APUDEP\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Ancienne image supprimée : C:\\Users\\GLS\\Desktop\\Backend_de_mon_projetSoutenance\\apudep-backend\\uploads\\1757547133639-Bureau APUDEP .png"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1757552981614-87987944.png"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68b5715967cc822f79bc2eed, Titre=\"Mise en place du bureau de l'APUDEP\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68c221daeacff81340a3204f)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68c221daeacff81340a3204f, Titre=\"Formation en dev web\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68c221daeacff81340a3204f, Titre=\"Formation en dev web\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Ancienne image supprimée : C:\\Users\\GLS\\Desktop\\Backend_de_mon_projetSoutenance\\apudep-backend\\uploads\\1757552981614-87987944.png"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1757557025493-457355151.png"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68b5715967cc822f79bc2eed, Titre=\"Mise en place du bureau de l'APUDEP\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Nouveau membre ajouté : \"Saliou Diallo\" (ID=68c23595e112b6ec42e2f7bc)"}
+{"level":"info","message":"🗑️ Membre supprimé : ID=68c23595e112b6ec42e2f7bc, Nom=\"Saliou Diallo\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Nouveau membre ajouté : \"Saliou Diallo\" (ID=68c23753e112b6ec42e2f7c7)"}
+{"level":"info","message":"🗑️ Membre supprimé : ID=68c23753e112b6ec42e2f7c7, Nom=\"Saliou Diallo\""}
+{"level":"info","message":"✅ Nouveau membre ajouté : Sow Alpha Amadou (ID=68c23793e112b6ec42e2f7ce)"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"warn","message":"⚠️ Validation échouée : L'image est obligatoire pour un nouveau membre"}
+{"level":"info","message":"✅ Nouveau membre ajouté : Sow Alpha Amadou (ID=68c2a2b0fbf5e981f97a996e)"}
+{"level":"info","message":"🗑️ Membre supprimé : ID=68c23793e112b6ec42e2f7ce, Nom=Sow Alpha Amadou"}
+{"level":"warn","message":"⚠️ Suppression échouée : Membre non trouvé"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Nouveau membre ajouté : Sow Alpha Amadou (ID=68c2a75cfbf5e981f97a9981)"}
+{"level":"info","message":"🗑️ Membre supprimé : ID=68c2a75cfbf5e981f97a9981, Nom=Sow Alpha Amadou"}
+{"level":"info","message":"✅ Nouveau membre ajouté : Diallo Mamadou Moussa (ID=68c2a79afbf5e981f97a9988)"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Nouveau membre ajouté : \"Saliou Diallo\" (ID=68c2b333d7088d271635766d)"}
+{"level":"info","message":"🗑️ Membre supprimé : ID=68a73a77c95867446edbb1dd, Nom=\"Saliou Diallo\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Nouveau membre ajouté : Diallo Mamadou Moussa (ID=68c2b6d8d7088d2716357689)"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Nouveau membre ajouté : cisse (ID=68c2d0d437176bf76bc3cfb6)"}
+{"level":"info","message":"✅ Nouveau membre ajouté : cisse (ID=68c2d0f837176bf76bc3cfbb)"}
+{"level":"info","message":"🗑️ Membre supprimé : ID=68c2d0d437176bf76bc3cfb6, Nom=cisse"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"error":"Operation `news.find()` buffering timed out after 10000ms","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"Operation `members.find()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors de la récupération des membres"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"error":"app is not defined","level":"error","message":"❌ Erreur lors du login"}
+{"error":"app is not defined","level":"error","message":"❌ Erreur lors du login"}
+{"error":"app is not defined","level":"error","message":"❌ Erreur lors du login"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"warn","message":"⚠️ Validation échouée : L'image est obligatoire pour un nouveau membre"}
+{"level":"info","message":"✅ Nouveau membre ajouté : Boubacar Conde (ID=68c80823b2e1e4fdd5582c51)"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Nouveau membre ajouté : Elhadj tidiane Diallo (ID=68c80857b2e1e4fdd5582c5e)"}
+{"level":"info","message":"🗑️ Membre supprimé : ID=68c80857b2e1e4fdd5582c5e, Nom=Elhadj tidiane Diallo"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"error":"getaddrinfo ENOTFOUND ac-xhx14zf-shard-00-01.qc8vy5i.mongodb.net","level":"error","message":"❌ Erreur lors du login"}
+{"error":"getaddrinfo ENOTFOUND ac-xhx14zf-shard-00-01.qc8vy5i.mongodb.net","level":"error","message":"❌ Erreur lors du login"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Nouveau membre ajouté : Boubacar Conde (ID=68c83a3528dacc7554969b0b)"}
+{"level":"info","message":"🗑️ Membre supprimé : ID=68c83a3528dacc7554969b0b, Nom=Boubacar Conde"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Nouveau membre ajouté : Boubacar Conde (ID=68c84cc0301357a8ebe449a1)"}
+{"level":"warn","message":"⚠️ Validation échouée : L'image est obligatoire pour un nouveau membre"}
+{"level":"info","message":"✅ Nouveau membre ajouté : Boubacar Conde (ID=68c84cde301357a8ebe449a8)"}
+{"level":"info","message":"🗑️ Membre supprimé : ID=68c84cde301357a8ebe449a8, Nom=Boubacar Conde"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68c85d811f087c8f5325f874)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68c85d811f087c8f5325f874, Titre=\"Formation en dev perso\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68c85d811f087c8f5325f874, Titre=\"Formation en dev perso\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68c85f5e1f087c8f5325f881)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68c85f5e1f087c8f5325f881, Titre=\"Formation en js\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68c85f5e1f087c8f5325f881, Titre=\"Formation en js\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68c8602b1f087c8f5325f88f)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68c8602b1f087c8f5325f88f, Titre=\"Formation\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Ancienne image supprimée : C:\\Users\\GLS\\Desktop\\Backend_de_mon_projetSoutenance\\apudep-backend\\uploads\\1757962283116-267765788.png"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1757962323376-308034312.png"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68c8602b1f087c8f5325f88f, Titre=\"Formation\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Ancienne image supprimée : C:\\Users\\GLS\\Desktop\\Backend_de_mon_projetSoutenance\\apudep-backend\\uploads\\1757962323376-308034312.png"}
+{"level":"info","message":"🖼️ Nouvelle image ajoutée : /uploads/1757962543765-878032078.png"}
+{"level":"info","message":"✅ Actualité mise à jour : ID=68c8602b1f087c8f5325f88f, Titre=\"Formation\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68c8602b1f087c8f5325f88f, Titre=\"Formation\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68c861571f087c8f5325f8a2)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68c861571f087c8f5325f8a2, Titre=\"Formation\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68c861571f087c8f5325f8a2, Titre=\"Formation\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68c862661f087c8f5325f8af)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68c862661f087c8f5325f8af, Titre=\"Formation en dev web\""}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68c862671f087c8f5325f8b3)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68c862671f087c8f5325f8b3, Titre=\"Formation en dev web\""}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68c862661f087c8f5325f8b1)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68c862661f087c8f5325f8b1, Titre=\"Formation en dev web\""}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68c862671f087c8f5325f8b5)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68c862671f087c8f5325f8b5, Titre=\"Formation en dev web\""}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68c862681f087c8f5325f8b7)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68c862681f087c8f5325f8b7, Titre=\"Formation en dev web\""}
+{"level":"info","message":"🔔 Événement Socket.IO 'nouvelleActualite' émis (ID=68c862681f087c8f5325f8b9)"}
+{"level":"info","message":"✅ Nouvelle actualité créée : ID=68c862681f087c8f5325f8b9, Titre=\"Formation en dev web\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"warn","message":"⚠️ Tentative de suppression d'une actualité inexistante (ID: 68c862681f087c8f5325f8b9)"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68c862681f087c8f5325f8b9, Titre=\"Formation en dev web\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68c862681f087c8f5325f8b7, Titre=\"Formation en dev web\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68c862671f087c8f5325f8b5, Titre=\"Formation en dev web\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68c862671f087c8f5325f8b3, Titre=\"Formation en dev web\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68c862661f087c8f5325f8b1, Titre=\"Formation en dev web\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🗑️ Actualité supprimée : ID=68c862661f087c8f5325f8af, Titre=\"Formation en dev web\""}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"🟢 Connexion réussie pour l'administrateur : elhadjtidianediallo504@gmail.com"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}
+{"level":"info","message":"✅ Actualités récupérées avec succès"}

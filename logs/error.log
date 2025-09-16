@@ -1,0 +1,50 @@
+{"error":"member is not defined","level":"error","message":"❌ Échec d'ajout/modification membre"}
+{"error":"Member validation failed: name: Path `name` is required., role: Path `role` is required., bio: Path `bio` is required., img: Path `img` is required.","level":"error","message":"❌ Échec d'ajout/modification membre"}
+{"error":"Member validation failed: name: Path `name` is required., role: Path `role` is required., bio: Path `bio` is required., img: Path `img` is required.","level":"error","message":"❌ Échec d'ajout/modification membre"}
+{"error":"Member validation failed: name: Path `name` is required., role: Path `role` is required., bio: Path `bio` is required., img: Path `img` is required.","level":"error","message":"❌ Échec d'ajout/modification membre"}
+{"error":"Member validation failed: name: Path `name` is required., role: Path `role` is required., bio: Path `bio` is required.","level":"error","message":"❌ Échec d'ajout/modification membre"}
+{"error":"Member validation failed: name: Path `name` is required., role: Path `role` is required., bio: Path `bio` is required., img: Path `img` is required.","level":"error","message":"❌ Échec d'ajout/modification membre"}
+{"error":"Member validation failed: name: Path `name` is required., role: Path `role` is required., bio: Path `bio` is required., img: Path `img` is required.","level":"error","message":"❌ Échec d'ajout/modification membre"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login admin"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login admin"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login admin"}
+{"error":"path is not defined","level":"error","message":"❌ Erreur serveur lors de la mise à jour d'actualité"}
+{"error":"path is not defined","level":"error","message":"❌ Erreur serveur lors de la mise à jour d'actualité"}
+{"error":"fs is not defined","level":"error","message":"❌ Erreur serveur lors de la mise à jour d'actualité"}
+{"error":"getaddrinfo ENOTFOUND ac-xhx14zf-shard-00-02.qc8vy5i.mongodb.net","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"Illegal arguments: undefined, string","level":"error","message":"❌ Erreur lors du login admin"}
+{"error":"Operation `news.find()` buffering timed out after 10000ms","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"User validation failed: username: Path `username` is required.","level":"error","message":"❌ Erreur lors du login admin"}
+{"error":"User validation failed: username: Path `username` is required.","level":"error","message":"❌ Erreur lors du login admin"}
+{"error":"E11000 duplicate key error collection: apudep-backend.users index: username_1 dup key: { username: \"admin\" }","level":"error","message":"❌ Erreur lors du login admin"}
+{"error":"E11000 duplicate key error collection: apudep-backend.users index: username_1 dup key: { username: \"admin\" }","level":"error","message":"❌ Erreur lors du login admin"}
+{"error":"Operation `news.find()` buffering timed out after 10000ms","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"connection <monitor> to 65.62.17.239:27017 closed","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"connect ETIMEDOUT 65.62.17.239:27017","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"connect ETIMEDOUT 65.62.17.239:27017","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"connect ETIMEDOUT 65.62.17.239:27017","level":"error","message":"❌ Erreur lors du login"}
+{"error":"Socket 'secureConnect' timed out after 49689ms (connectTimeoutMS: 30000)","level":"error","message":"❌ Erreur lors du login"}
+{"error":"getaddrinfo ENOTFOUND ac-xhx14zf-shard-00-01.qc8vy5i.mongodb.net","level":"error","message":"❌ Erreur lors du login"}
+{"error":"getaddrinfo ENOTFOUND ac-xhx14zf-shard-00-01.qc8vy5i.mongodb.net","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"Operation `news.find()` buffering timed out after 10000ms","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"Operation `news.find()` buffering timed out after 10000ms","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login"}
+{"error":"getaddrinfo ENOTFOUND ac-xhx14zf-shard-00-01.qc8vy5i.mongodb.net","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"getaddrinfo ENOTFOUND ac-xhx14zf-shard-00-01.qc8vy5i.mongodb.net","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"getaddrinfo ENOTFOUND ac-xhx14zf-shard-00-01.qc8vy5i.mongodb.net","level":"error","message":"❌ Erreur lors du login"}
+{"error":"Socket 'secureConnect' timed out after 30211ms (connectTimeoutMS: 30000)","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"Socket 'secureConnect' timed out after 30198ms (connectTimeoutMS: 30000)","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"Operation `news.find()` buffering timed out after 10000ms","level":"error","message":"❌ Échec de récupération des actualités"}
+{"error":"Operation `members.find()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors de la récupération des membres"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login"}
+{"error":"app is not defined","level":"error","message":"❌ Erreur lors du login"}
+{"error":"app is not defined","level":"error","message":"❌ Erreur lors du login"}
+{"error":"app is not defined","level":"error","message":"❌ Erreur lors du login"}
+{"error":"getaddrinfo ENOTFOUND ac-xhx14zf-shard-00-01.qc8vy5i.mongodb.net","level":"error","message":"❌ Erreur lors du login"}
+{"error":"getaddrinfo ENOTFOUND ac-xhx14zf-shard-00-01.qc8vy5i.mongodb.net","level":"error","message":"❌ Erreur lors du login"}
+{"error":"Operation `users.findOne()` buffering timed out after 10000ms","level":"error","message":"❌ Erreur lors du login"}
